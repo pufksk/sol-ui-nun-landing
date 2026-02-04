@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #03140A;
+  --foreground: #ffffff;
+  --pine-neon: #00FF94;
+  --icy-cyan: #A6F0FF;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Glassmorphism utility */
+.glass {
+  background: rgba(3, 20, 10, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Frosted glass glow text */
+.frosted-glow {
+  text-shadow: 0 0 10px rgba(166, 240, 255, 0.3),
+               0 0 20px rgba(166, 240, 255, 0.2);
+}
+
+/* Premium gradient for accents */
+.text-pine-gradient {
+  background: linear-gradient(to right, #00FF94, #A6F0FF);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Hide scrollbar for cinematic feel */
+::-webkit-scrollbar {
+  display: none;
+}
+
+* {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
